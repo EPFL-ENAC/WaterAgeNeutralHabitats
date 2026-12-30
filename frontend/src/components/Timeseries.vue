@@ -229,6 +229,12 @@ export default {
             position: "bottom",
             rotate: 45,
           },
+          // ECharts defaults the emphasized markArea label to "top".
+          emphasis: {
+            label: {
+              position: "bottom",
+            },
+          },
           data: this.keyPeriods.map((keyPeriod) => {
             return [
               {
